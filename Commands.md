@@ -77,7 +77,7 @@ Note: If you have the Roles or Permissions value set to something, you don't nee
 
 *** 
 
-Here is an example of everything you learned combined in one class.
+Here is an example of everything you learned combined in one class. Feel free to test it out and experiment with the code.
 ```
 @Command(desc = "A command for testing purposes", usage = "!test {...}", aliases = {"t", "testing"}, serverOnly = true, roles = "tester")
 public class Test {
